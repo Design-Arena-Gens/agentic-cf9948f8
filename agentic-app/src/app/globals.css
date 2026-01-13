@@ -1,0 +1,75 @@
+:root {
+  --rayz-ink: #0d0c15;
+  --rayz-mist: #f7f3f1;
+  --rayz-rose: #e7d4cf;
+  --rayz-amber: #fbd2a6;
+  --rayz-azul: #c8e6ff;
+  --rayz-emerald: #59c2a2;
+  --rayz-plum: #7a52ff;
+  --page-gradient: linear-gradient(135deg, #f7f3f1 0%, #f3f1ff 40%, #fff9f3 100%);
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(13, 12, 21, 0.18);
+  --text-primary: #111015;
+  --text-secondary: rgba(17, 16, 21, 0.62);
+  --shadow-soft: 0 18px 45px rgba(17, 16, 21, 0.12);
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--page-gradient);
+  font-family: var(--font-geist-sans), "Plus Jakarta Sans", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 32px 16px 64px;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 28px 14px 56px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px 44px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:root[data-theme="night"] {
+  --page-gradient: radial-gradient(circle at 20% 20%, #151625, #08060f 55%);
+  --glass-bg: rgba(15, 14, 27, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.64);
+  --shadow-soft: 0 25px 75px rgba(0, 0, 0, 0.3);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
